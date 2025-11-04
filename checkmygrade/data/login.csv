@@ -1,0 +1,4 @@
+User_id,Password,Role
+admin@example.edu,AgwICgUdGBQB,admin
+professor@example.edu,ExoKBRsMChQ=,professor
+student@example.edu,AgQAGw==,student

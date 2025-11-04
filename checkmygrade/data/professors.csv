@@ -1,0 +1,11 @@
+Professor_id,Professor_name,Rank,Course_id,email_address
+dr.taylor@example.edu,Dr Taylor,Associate Professor,CS101,dr.taylor@example.edu
+dr.nguyen@example.edu,Dr Nguyen,Professor,MATH201,dr.nguyen@example.edu
+dr.harris@example.edu,Dr Harris,Assistant Professor,ENG150,dr.harris@example.edu
+dr.owens@example.edu,Dr Owens,Professor,CS201,dr.owens@example.edu
+dr.patel@example.edu,Dr Patel,Associate Professor,MATH310,dr.patel@example.edu
+dr.hernandez@example.edu,Dr Hernandez,Professor,HIST210,dr.hernandez@example.edu
+dr.lee@example.edu,Dr Lee,Assistant Professor,BIO120,dr.lee@example.edu
+dr.kim@example.edu,Dr Kim,Associate Professor,CHEM130,dr.kim@example.edu
+dr.alvarez@example.edu,Dr Alvarez,Professor,PHYS220,dr.alvarez@example.edu
+dr.jones@example.edu,Dr Jones,Assistant Professor,ECON200,dr.jones@example.edu
